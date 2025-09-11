@@ -1,0 +1,8 @@
+langchain
+langchain-openai
+langchain-community
+openai
+python-dotenv
+fastapi
+uvicorn
+google-search-results
